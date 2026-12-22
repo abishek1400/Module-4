@@ -1,24 +1,32 @@
-# List Operations in Python: Sum of List Items
+# Classes and Objects in Python: Calculate the Area of a Circle
 
 ## 🎯 Aim
-To write a Python program that calculates the **sum of all elements** in a list.
+To write a Python program that calculates the **area of a circle** based on the radius provided by the user. This program uses a class named `cse` and a method `mech` to perform the calculation.
 
 ## 🧠 Algorithm
-1. Define a list of numbers.
-2. Use Python’s built-in `sum()` function to calculate the total.
-3. Print the result.
+1. **Get user input**: Take the radius of the circle as input from the user.
+2. **Define the class**: Create a class named `cse`.
+3. **Define the method**: Inside the class, define the method `mech` to calculate the area of the circle using the formula:  
+   Area = pi *r^2 
+4. **Execute the program**: Create an object of the class and call the method with the radius value.
 
 ## 🧾 Program
-
 ```
-items=[153,147,124,102]
-print(sum(items))
+import math
 
+class cse:
+    def mech(self, r):
+        area = math.pi * r * r
+        print("Area of circle: {:.2f}".format(area))
+
+radius = float(input())
+obj = cse()
+obj.mech(radius)
 ```
 
 ## Output
-<img width="395" height="201" alt="image" src="https://github.com/user-attachments/assets/df11ebc8-f34b-4f3b-84d6-7af5c27ce4fc" />
+<img width="585" height="181" alt="image" src="https://github.com/user-attachments/assets/493f61ba-c0ed-421f-9a4d-46a207755231" />
 
 
 ## Result
-Thus, the program to find the Sum of List Items in Python was executed successfully.
+Thus, the program to calculate the area of a circle using Classes and Objects in Python was executed successfully.
